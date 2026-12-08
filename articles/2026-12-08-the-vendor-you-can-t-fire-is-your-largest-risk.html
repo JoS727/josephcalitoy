@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head>
+<base href="/"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Vendor You Can’t Fire Is Your Largest Risk | Josephcalitoy</title><meta name="description" content="Joseph Calitoy — Air Force veteran, computer engineer, founder, author, musician and artist. Explore his professional biographies."><link rel="canonical" href="https://josephcalitoy.com/articles/2026-12-08-the-vendor-you-can-t-fire-is-your-largest-risk.html"><link rel="icon" href="/calitoy-favicon.png"><style>body{margin:0;background:#080912;color:#e9e6df;font:17px/1.65 system-ui,sans-serif}main{max-width:980px;margin:auto;padding:48px 24px}h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.1;margin:.3em 0}h2{line-height:1.2}a{color:#d6a63b}a:focus-visible,summary:focus-visible{outline:3px solid #d6a63b;outline-offset:4px}.eyebrow{color:#d6a63b;text-transform:uppercase;letter-spacing:.2em;font-size:.8rem}.intro{max-width:740px}.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px;margin-top:24px}details{border:1px solid #55515c;border-radius:12px;padding:20px;background:#12131d;align-self:start}summary{cursor:pointer;font-weight:700;font-size:1.2rem}summary::marker{color:#d6a63b}.enter{display:inline-block;padding:8px 18px;border:1px solid #d6a63b;border-radius:6px;text-decoration:none}footer{margin-top:36px}img{width:100%;max-width:200px;border-radius:12px;float:right;margin:0 0 24px 24px;object-fit:cover;overflow:hidden}@media(max-width:480px){img{float:none;margin:0 0 20px 0}}.intro{overflow:auto}</style>
+<style>
+  .journal-page { max-width: 760px; margin: 0 auto; padding: 72px 24px 96px; color: #f5f7fb;
+     }
+  .journal-kicker { font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: #77e0ff; margin: 0 0 18px; }
+  .journal-page h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.1; margin: 0 0 14px; letter-spacing: -0.01em; }
+  .journal-meta { font-family: 'Manrope', sans-serif; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #aeb7c4; margin: 0 0 40px; }
+  .journal-body { font-size: 17px; line-height: 1.85; }
+  .journal-body p { margin: 0 0 22px; }
+  .journal-body h2 { font-size: 22px; margin: 38px 0 14px; letter-spacing: 0; }
+  .journal-body blockquote { margin: 30px 0; padding-left: 20px; border-left: 2px solid #77e0ff; color: #aeb7c4; font-style: italic; }
+  .journal-body a { color: #77e0ff; }
+  .journal-back { display: inline-block; margin-top: 44px; font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: #77e0ff; text-decoration: none; border-bottom: 1px solid #77e0ff55; padding-bottom: 3px; }
+  .journal-list { list-style: none; padding: 0; margin: 0; }
+  .journal-list li { padding: 22px 0; border-bottom: 1px solid #aeb7c433; }
+  .journal-list a { color: #f5f7fb; text-decoration: none; font-size: 20px; }
+  .journal-list .d { display: block; font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #aeb7c4; margin-top: 6px; }
+</style>
+</head><body><main>
+<main class="journal-page">
+  <p class="journal-kicker">Field Notes</p>
+  
+
+<h1>The Vendor You Can’t Fire Is Your Largest Risk</h1>
+<p class="meta">December 8, 2026 · Field Notes</p>
+<div class="journal-body">
+    <p>Risk registers are usually a list of things that could break. The more useful list is a ranking of things you could not leave.</p>
+    <p>Every organization I have audited had at least one vendor it could not fire. Not would not — could not. The contract auto-renewed in a window nobody tracked. The data lived in a schema nobody documented. The integration was done by a consultant who left in 2021. The team had stopped hiring for the skill the vendor replaced.</p>
+    <p>That is the real dependency. Not that the vendor might fail. That if it failed, or raised prices, or was acquired by someone who does not like you, you would have no move.</p>
+<h2>Exit cost is the number that matters</h2>
+    <p>Procurement negotiates price. Almost nobody negotiates exit. The line item is what gets approved; the question of how you would migrate off is deferred to a future version of the company that is assumed to be richer and calmer.</p>
+    <p>Ask for the exit number before you sign. What would it cost, in engineering weeks and dollars, to be off this system in twelve months? If nobody can answer, that is the answer: more than you can afford. Price the dependency alongside the subscription.</p>
+<h2>Four clauses, read out loud</h2>
+    <p>Data portability in a usable format, on request, at any time, not just at termination. A termination-for-convenience right with a defined notice period — thirty or sixty days, not the vendor’s fiscal year. A price ceiling for renewal, in writing. And an assignment clause that gives you the right to terminate if the company is sold.</p>
+    <p>None of these are exotic. All of them are routinely absent, because the sales cycle rewards speed and the renewal cycle rewards inertia.</p>
+<blockquote>A vendor you cannot leave is not a supplier. It is a landlord.</blockquote>
+<h2>The quiet version of lock-in</h2>
+    <p>Outright lock-in is easy to spot: proprietary format, no export button, hostile terms. The dangerous version is subtler. The tool is fine, the export works, and the lock-in is human. Nobody on staff remembers how the thing was configured, so nobody can rebuild it elsewhere.</p>
+    <p>That is a documentation problem pretending to be a procurement problem. The fix is unglamorous: one runbook, written by the person who did the integration, reviewed once a year, kept somewhere a new hire can find it.</p>
+<h2>What I actually do</h2>
+    <p>Once a year I take the list of systems that touch customer data and rank them by how hard they would be to leave. Not by spend — by exit cost. The top three get a written migration sketch, half a page, no code. It takes an afternoon.</p>
+    <p>Twice in my career that half-page has become the most valuable document in the company. Once when a vendor was acquired and the new owner tripled the renewal. Once when a vendor simply stopped answering email for eleven days.</p>
+    <p>You do not need a better risk register. You need to know which doors are locked from the outside, before you need to leave.</p>
+  </div><footer><a href="https://calitoy.com/">Calitoy.com</a> · <a href="https://author.calitoy.com/">Author bookshelf</a></footer></main><script>function reveal(){const id=location.hash.slice(1);const el=document.getElementById(id);if(el&&el.tagName==="DETAILS")el.open=true}addEventListener("hashchange",reveal);reveal();</script><script src="https://ads.calitoy.com/widget.js" defer></script>
+</body></html>
