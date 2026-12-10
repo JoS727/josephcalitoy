@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head>
+<base href="/"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Log You Didn't Keep Is the One You'll Need | Josephcalitoy</title><meta name="description" content="Joseph Calitoy — Air Force veteran, computer engineer, founder, author, musician and artist. Explore his professional biographies."><link rel="canonical" href="https://josephcalitoy.com/articles/2026-12-10-the-log-you-didn-t-keep-is-the-one-you-ll-need.html"><link rel="icon" href="/calitoy-favicon.png"><style>body{margin:0;background:#080912;color:#e9e6df;font:17px/1.65 system-ui,sans-serif}main{max-width:980px;margin:auto;padding:48px 24px}h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.1;margin:.3em 0}h2{line-height:1.2}a{color:#d6a63b}a:focus-visible,summary:focus-visible{outline:3px solid #d6a63b;outline-offset:4px}.eyebrow{color:#d6a63b;text-transform:uppercase;letter-spacing:.2em;font-size:.8rem}.intro{max-width:740px}.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px;margin-top:24px}details{border:1px solid #55515c;border-radius:12px;padding:20px;background:#12131d;align-self:start}summary{cursor:pointer;font-weight:700;font-size:1.2rem}summary::marker{color:#d6a63b}.enter{display:inline-block;padding:8px 18px;border:1px solid #d6a63b;border-radius:6px;text-decoration:none}footer{margin-top:36px}img{width:100%;max-width:200px;border-radius:12px;float:right;margin:0 0 24px 24px;object-fit:cover;overflow:hidden}@media(max-width:480px){img{float:none;margin:0 0 20px 0}}.intro{overflow:auto}</style>
+<style>
+  .journal-page { max-width: 760px; margin: 0 auto; padding: 72px 24px 96px; color: #f5f7fb;
+     }
+  .journal-kicker { font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: #77e0ff; margin: 0 0 18px; }
+  .journal-page h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.1; margin: 0 0 14px; letter-spacing: -0.01em; }
+  .journal-meta { font-family: 'Manrope', sans-serif; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #aeb7c4; margin: 0 0 40px; }
+  .journal-body { font-size: 17px; line-height: 1.85; }
+  .journal-body p { margin: 0 0 22px; }
+  .journal-body h2 { font-size: 22px; margin: 38px 0 14px; letter-spacing: 0; }
+  .journal-body blockquote { margin: 30px 0; padding-left: 20px; border-left: 2px solid #77e0ff; color: #aeb7c4; font-style: italic; }
+  .journal-body a { color: #77e0ff; }
+  .journal-back { display: inline-block; margin-top: 44px; font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: #77e0ff; text-decoration: none; border-bottom: 1px solid #77e0ff55; padding-bottom: 3px; }
+  .journal-list { list-style: none; padding: 0; margin: 0; }
+  .journal-list li { padding: 22px 0; border-bottom: 1px solid #aeb7c433; }
+  .journal-list a { color: #f5f7fb; text-decoration: none; font-size: 20px; }
+  .journal-list .d { display: block; font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #aeb7c4; margin-top: 6px; }
+</style>
+</head><body><main>
+<main class="journal-page">
+  <p class="journal-kicker">Field Notes</p>
+  
+
+
+
+<h1>The Log You Didn't Keep Is the One You'll Need</h1>
+<p class="meta">December 10, 2026 · Field Notes</p>
+<div class="journal-body">
+<p>Every organization I have investigated had excellent logging right up until the moment logging mattered.</p>
+<p>Not because the engineers were careless. Because retention was set by someone optimizing a storage bill two years earlier, and nobody revisited the number when the system changed underneath it.</p>
+<h2>The default is thirty days</h2>
+<p>Thirty days is the most common retention window I find, and it is almost never a decision. It is a default, inherited from a managed service, accepted because it was cheap and nobody asked what it was for.</p>
+<p>Thirty days covers troubleshooting. It does not cover investigation. Most serious intrusions are discovered well after the first thirty days, often by a third party, often months later. By then the evidence of how they got in has been deleted by a scheduled job that ran exactly as designed.</p>
+<h2>Retention is a legal question before it is an engineering one</h2>
+<p>Before you pick a number, ask three people: your lawyer, your insurer, and the customer who will ask what you knew and when. Their answers will not agree, and the disagreement is the actual requirement.</p>
+<p>Some data you must keep longer than you want to. Some you must delete faster than you would like. Both obligations attach to categories of data, not to a single bucket called logs, which means you have to separate authentication events from application debug noise instead of sending everything to the same index with the same clock.</p>
+<h2>What to keep, concretely</h2>
+<p>Authentication and authorization decisions, including failures. Changes to identity and permissions. Administrative actions in cloud control planes. DNS and egress records for anything that leaves your network. The build and deploy history, with who approved it.</p>
+<p>You do not need every HTTP request body for a year. You do need to know which account added which key at 3:14 a.m. and whether that account had done it before.</p>
+<h2>Test the archive or it does not exist</h2>
+<p>Cold storage is where evidence goes to become unreadable. I have watched a team spend nine hours restoring an archive from a format that the vendor had deprecated a year earlier, while the clock on a notification deadline ran.</p>
+<p>Once a quarter, pick a random day from last year and produce the answer to one question from the archive. How many accounts were created that day, and by whom. If you cannot, your retention policy is a document about intentions.</p>
+<h2>The cost argument is backwards</h2>
+<p>Storage is cheap. Reconstruction is not. The invoice for a forensic consultant billing hourly to establish a timeline that your logs would have answered in a query is the most expensive logging decision you will ever make.</p>
+<p>Set retention explicitly, write down why, put an owner on the number, and revisit it when the architecture changes. That is the whole policy. The rest is indexing.</p>
+</div><footer><a href="https://calitoy.com/">Calitoy.com</a> · <a href="https://author.calitoy.com/">Author bookshelf</a></footer></main><script>function reveal(){const id=location.hash.slice(1);const el=document.getElementById(id);if(el&&el.tagName==="DETAILS")el.open=true}addEventListener("hashchange",reveal);reveal();</script><script src="https://ads.calitoy.com/widget.js" defer></script>
+</body></html>
