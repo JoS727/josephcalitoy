@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head>
+<base href="/"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Vendor Passed the Audit. That's the Problem. | Josephcalitoy</title><meta name="description" content="Every procurement packet I have read this year contains a SOC 2 report, and every one of them is treated as a verdict."><link rel="canonical" href="https://josephcalitoy.com/articles/2026-12-11-the-vendor-passed-the-audit-that-s-the-problem.html"><link rel="icon" href="/calitoy-favicon.png"><style>body{margin:0;background:#080912;color:#e9e6df;font:17px/1.65 system-ui,sans-serif}main{max-width:980px;margin:auto;padding:48px 24px}h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.1;margin:.3em 0}h2{line-height:1.2}a{color:#d6a63b}a:focus-visible,summary:focus-visible{outline:3px solid #d6a63b;outline-offset:4px}.eyebrow{color:#d6a63b;text-transform:uppercase;letter-spacing:.2em;font-size:.8rem}.intro{max-width:740px}.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px;margin-top:24px}details{border:1px solid #55515c;border-radius:12px;padding:20px;background:#12131d;align-self:start}summary{cursor:pointer;font-weight:700;font-size:1.2rem}summary::marker{color:#d6a63b}.enter{display:inline-block;padding:8px 18px;border:1px solid #d6a63b;border-radius:6px;text-decoration:none}footer{margin-top:36px}img{width:100%;max-width:200px;border-radius:12px;float:right;margin:0 0 24px 24px;object-fit:cover;overflow:hidden}@media(max-width:480px){img{float:none;margin:0 0 20px 0}}.intro{overflow:auto}</style>
+<style>
+  .journal-page { max-width: 760px; margin: 0 auto; padding: 72px 24px 96px; color: #f5f7fb;
+     }
+  .journal-kicker { font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: #77e0ff; margin: 0 0 18px; }
+  .journal-page h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.1; margin: 0 0 14px; letter-spacing: -0.01em; }
+  .journal-meta { font-family: 'Manrope', sans-serif; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #aeb7c4; margin: 0 0 40px; }
+  .journal-body { font-size: 17px; line-height: 1.85; }
+  .journal-body p { margin: 0 0 22px; }
+  .journal-body h2 { font-size: 22px; margin: 38px 0 14px; letter-spacing: 0; }
+  .journal-body blockquote { margin: 30px 0; padding-left: 20px; border-left: 2px solid #77e0ff; color: #aeb7c4; font-style: italic; }
+  .journal-body a { color: #77e0ff; }
+  .journal-back { display: inline-block; margin-top: 44px; font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: #77e0ff; text-decoration: none; border-bottom: 1px solid #77e0ff55; padding-bottom: 3px; }
+  .journal-list { list-style: none; padding: 0; margin: 0; }
+  .journal-list li { padding: 22px 0; border-bottom: 1px solid #aeb7c433; }
+  .journal-list a { color: #f5f7fb; text-decoration: none; font-size: 20px; }
+  .journal-list .d { display: block; font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #aeb7c4; margin-top: 6px; }
+</style>
+</head><body><main>
+<main class="journal-page">
+  <p class="journal-kicker">Field Notes</p>
+  
+
+
+
+
+<h1>The Vendor Passed the Audit. That's the Problem.</h1>
+<p class="meta">December 11, 2026 · Field Notes</p>
+<div class="journal-body">
+<p>Every procurement packet I have read this year contains a SOC 2 report, and every one of them is treated as a verdict.</p>
+<p>It is not a verdict. It is a scope document with a logo on it.</p>
+<p>An audit tests whether the controls you wrote down exist and operate as described. It does not test whether they are the right controls, whether they cover the system you are actually buying, or whether the vendor can detect anything at all.</p>
+<h2>What the report proves</h2>
+<p>It proves a third party looked at a defined set of systems over a defined window and found evidence that procedures were followed. That is worth something. It is not the same as security.</p>
+<p>I have seen a clean report from a vendor whose production database and their audit boundary were two different things. The auditors were not lying. Nobody had ever asked them to look at production.</p>
+<p>Read the scope paragraph before you read the opinion. Most people skip it. It is the only paragraph that tells you what was examined.</p>
+<h2>Ask for the exceptions</h2>
+<p>Every audit produces a list of things that failed or were remediated late. It is usually in section four, it is usually short, and it is usually the most informative page in the document.</p>
+<p>A vendor with two minor exceptions and a clear remediation timeline is a functioning organization. A vendor with zero exceptions across a complex scope has either excellent engineering or an auditor who was told what to look at. Both exist. One of them you want to know about before signing.</p>
+<h2>The pen test letter is not the pen test</h2>
+<p>Everyone forwards the summary page that says "no critical findings." Ask for the full report, including the methodology, the assets in scope, and what the testers were not allowed to do.</p>
+<p>If the tester could not touch production, could not attempt social engineering, and tested a staging environment from 2022, the letter is true and useless. I have signed off on exactly one such report in my career, and only because the compensating controls were documented and I had verified them myself.</p>
+<h2>Subprocessors are the actual attack surface</h2>
+<p>Your vendor's security posture includes the eleven companies it depends on. Ask for the subprocessor list, then ask what happens when one of them is breached and the vendor's customer data sits in that system.</p>
+<p>The answer should be a written procedure with a notification commitment and a tested plan, not a sentence about "industry-standard practices." Industry-standard practices is a phrase that means nobody has written this down.</p>
+<h2>One question that cuts through</h2>
+<p>Ask this: describe the last incident you had, what you found, how long it took, and what you changed.</p>
+<p>A vendor with a real security program answers in specifics, including the parts that were embarrassing. A vendor without one answers with an assurance that incidents are rare. The second answer is not a lie. It means they do not know.</p>
+<p>Pass the audit. Then ignore it and ask the questions the audit was never designed to answer. That is the whole job.</p>
+</div><footer><a href="https://calitoy.com/">Calitoy.com</a> · <a href="https://author.calitoy.com/">Author bookshelf</a></footer></main><script>function reveal(){const id=location.hash.slice(1);const el=document.getElementById(id);if(el&&el.tagName==="DETAILS")el.open=true}addEventListener("hashchange",reveal);reveal();</script><script src="https://ads.calitoy.com/widget.js" defer></script>
+</body></html>
