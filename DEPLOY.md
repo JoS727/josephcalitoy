@@ -1,5 +1,15 @@
 # Deploying josephcalitoy.com
 
+## December 10, 2026 domain split
+
+The root page is now the author site. Consulting is being moved to `calitoy.work`,
+with `calitoy.me` serving the same author source as `josephcalitoy.com`.
+The new nginx configurations are staged under `deployment/nginx/`; they must not
+be enabled until registration, DNS, and certificates are ready. Follow
+[the domain migration plan](deployment/DOMAIN_MIGRATION.md) for the activation
+order and redirect checks. Existing consulting URLs must keep working until the
+new destination passes public HTTPS checks.
+
 ## The live domain is NOT served by Cloudflare Pages
 
 `josephcalitoy.com` resolves to an A record `40.160.137.11` (core8, OVH) and is
