@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head>
+<base href="/"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Your Incident Response Plan Assumes a Calm Tuesday | Josephcalitoy</title><meta name="description" content="The document was written by people imagining themselves at their best. It will be executed by people at their worst."><link rel="canonical" href="https://josephcalitoy.com/articles/2026-12-14-your-incident-response-plan-assumes-a-calm-tuesday.html"><link rel="icon" href="/calitoy-favicon.png"><style>body{margin:0;background:#080912;color:#e9e6df;font:17px/1.65 system-ui,sans-serif}main{max-width:980px;margin:auto;padding:48px 24px}h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.1;margin:.3em 0}h2{line-height:1.2}a{color:#d6a63b}a:focus-visible,summary:focus-visible{outline:3px solid #d6a63b;outline-offset:4px}.eyebrow{color:#d6a63b;text-transform:uppercase;letter-spacing:.2em;font-size:.8rem}.intro{max-width:740px}.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px;margin-top:24px}details{border:1px solid #55515c;border-radius:12px;padding:20px;background:#12131d;align-self:start}summary{cursor:pointer;font-weight:700;font-size:1.2rem}summary::marker{color:#d6a63b}.enter{display:inline-block;padding:8px 18px;border:1px solid #d6a63b;border-radius:6px;text-decoration:none}footer{margin-top:36px}img{width:100%;max-width:200px;border-radius:12px;float:right;margin:0 0 24px 24px;object-fit:cover;overflow:hidden}@media(max-width:480px){img{float:none;margin:0 0 20px 0}}.intro{overflow:auto}</style>
+<style>
+  .journal-page { max-width: 760px; margin: 0 auto; padding: 72px 24px 96px; color: #f5f7fb;
+     }
+  .journal-kicker { font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: #77e0ff; margin: 0 0 18px; }
+  .journal-page h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.1; margin: 0 0 14px; letter-spacing: -0.01em; }
+  .journal-meta { font-family: 'Manrope', sans-serif; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #aeb7c4; margin: 0 0 40px; }
+  .journal-body { font-size: 17px; line-height: 1.85; }
+  .journal-body p { margin: 0 0 22px; }
+  .journal-body h2 { font-size: 22px; margin: 38px 0 14px; letter-spacing: 0; }
+  .journal-body blockquote { margin: 30px 0; padding-left: 20px; border-left: 2px solid #77e0ff; color: #aeb7c4; font-style: italic; }
+  .journal-body a { color: #77e0ff; }
+  .journal-back { display: inline-block; margin-top: 44px; font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: #77e0ff; text-decoration: none; border-bottom: 1px solid #77e0ff55; padding-bottom: 3px; }
+  .journal-list { list-style: none; padding: 0; margin: 0; }
+  .journal-list li { padding: 22px 0; border-bottom: 1px solid #aeb7c433; }
+  .journal-list a { color: #f5f7fb; text-decoration: none; font-size: 20px; }
+  .journal-list .d { display: block; font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #aeb7c4; margin-top: 6px; }
+</style>
+</head><body><main>
+<main class="journal-page">
+  <p class="journal-kicker">Field Notes</p>
+  
+
+
+
+
+
+
+
+<h1>Your Incident Response Plan Assumes a Calm Tuesday</h1>
+<p class="meta">December 14, 2026 · Field Notes</p>
+<div class="journal-body">
+<p>Most incident response plans are written on a Tuesday afternoon by a committee of competent people who are imagining a version of themselves that will be present at 3 a.m. on a Sunday. That person does not exist. The person who exists at 3 a.m. has been awake for nineteen hours, has four browser tabs of conflicting graphs, and is being asked to make a decision that will be discussed in a board meeting.</p>
+<p>The scarce resource in an incident is not information. It is decision-making capacity. Everything in the plan should be organized around spending that capacity on the two or three decisions that actually matter and removing the rest from the board entirely.</p>
+<p>That means pre-authorization. Write down, in advance, who can declare a severity one, who can take production down, who calls the customer, and who talks to legal. Names, not roles. A plan that says "the on-call lead coordinates communication" is a plan that produces fifteen minutes of people asking who the on-call lead is. A plan that says "Priya declares, Marcus takes prod down, I call the customer, nobody else speaks to them" produces a decision.</p>
+<p>The same logic applies to the runbook. If a runbook can only be executed by the person who wrote it, it is not a runbook, it is a memory. The test is simple and almost nobody runs it: hand the document to an engineer who has never touched the system, at the hour they would actually be on call, and watch them try. Every place they stop is a place the document is wrong. Most of those places are not technical. They are things like which dashboard to open first and what a normal graph looks like.</p>
+<p>The uncomfortable finding, in every exercise I have run, is that plans fail on communication long before they fail on engineering. The database goes down, the team fixes the database, and the incident lasts four hours because nobody told the support desk, so the support desk improvised a story, so the customers got two different explanations. The technical recovery took twenty minutes. The rest was coordination debt that had been accumulating for a year.</p>
+<p>Keep a decision log during the incident, not after. One line each: timestamp, decision, who made it, what information they had. This costs nothing at the time and it is the difference between a postmortem built on facts and a postmortem built on the most confident person's recollection. It also protects people, because a decision recorded with its context is a decision that can be judged fairly later.</p>
+<p>Then rehearse the boring parts. Not the dramatic failover &mdash; the failover works. Rehearse the page that goes out to customers, the status page update, the sentence the account manager says on the phone. Those are the things people write badly under pressure, and they are the things the customer actually experiences. A technically perfect recovery delivered with a badly written status update is remembered as a bad incident.</p>
+<p>The plan is not a compliance artifact and it is not a document about technology. It is a set of decisions taken in daylight by people who will not be there when they are needed, for the benefit of people who will be too tired to invent them. Write it for the tired person. They are the only reader who matters.</p>
+</div><footer><a href="https://calitoy.com/">Calitoy.com</a> · <a href="https://author.calitoy.com/">Author bookshelf</a></footer></main><script>function reveal(){const id=location.hash.slice(1);const el=document.getElementById(id);if(el&&el.tagName==="DETAILS")el.open=true}addEventListener("hashchange",reveal);reveal();</script><script src="https://ads.calitoy.com/widget.js" defer></script>
+</body></html>
