@@ -26,7 +26,7 @@ const DOWNLOADS = {
 };
 
 const CORS = {
-  'Access-Control-Allow-Origin': 'https://josephcalitoy.com',
+  'Access-Control-Allow-Origin': 'https://calitoy.work',
   'Access-Control-Allow-Methods': 'POST, OPTIONS',
   'Access-Control-Allow-Headers': 'Content-Type',
 };
@@ -126,12 +126,12 @@ export async function onRequestPost({ request, env }) {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         personalizations: [{ to: [{ email: alertTo }] }],
-        from: { email: 'leads@josephcalitoy.com', name: 'josephcalitoy.com' },
+        from: { email: 'leads@josephcalitoy.com', name: 'Calitoy Work' },
         subject: `New lead: ${email}`,
         content: [{
           type: 'text/plain',
           value: [
-            `A new lead just came through josephcalitoy.com.`,
+            `A new lead just came through calitoy.work.`,
             ``,
             `Email:   ${email}`,
             `Source:  ${record.source}`,

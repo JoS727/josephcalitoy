@@ -30,7 +30,7 @@
  */
 
 const CORS = {
-  'Access-Control-Allow-Origin': 'https://josephcalitoy.com',
+  'Access-Control-Allow-Origin': 'https://calitoy.work',
   'Access-Control-Allow-Methods': 'POST, OPTIONS',
   'Access-Control-Allow-Headers': 'Content-Type',
 };
@@ -81,7 +81,7 @@ async function fetchText(url, ms = 8000, limit = 400_000) {
       cf: { cacheTtl: 300, cacheEverything: true },
       headers: {
         // Identify honestly. Never impersonate a real AI crawler.
-        'User-Agent': 'CalitoyAIReadiness/1.0 (+https://josephcalitoy.com/ai-readiness)',
+        'User-Agent': 'CalitoyAIReadiness/1.0 (+https://calitoy.work/)',
         Accept: 'text/html,application/xhtml+xml,text/plain,*/*',
       },
     });
