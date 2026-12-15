@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head>
+<base href="/"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Threat Model That Fits on One Page | Josephcalitoy</title><meta name="description" content="Four lines: what we protect, who wants it, what we have accepted, and what would change our mind. Everything else is theatre."><link rel="canonical" href="https://josephcalitoy.com/articles/2026-12-15-the-threat-model-that-fits-on-one-page.html"><link rel="icon" href="/calitoy-favicon.png"><style>body{margin:0;background:#080912;color:#e9e6df;font:17px/1.65 system-ui,sans-serif}main{max-width:980px;margin:auto;padding:48px 24px}h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.1;margin:.3em 0}h2{line-height:1.2}a{color:#d6a63b}a:focus-visible,summary:focus-visible{outline:3px solid #d6a63b;outline-offset:4px}.eyebrow{color:#d6a63b;text-transform:uppercase;letter-spacing:.2em;font-size:.8rem}.intro{max-width:740px}.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px;margin-top:24px}details{border:1px solid #55515c;border-radius:12px;padding:20px;background:#12131d;align-self:start}summary{cursor:pointer;font-weight:700;font-size:1.2rem}summary::marker{color:#d6a63b}.enter{display:inline-block;padding:8px 18px;border:1px solid #d6a63b;border-radius:6px;text-decoration:none}footer{margin-top:36px}img{width:100%;max-width:200px;border-radius:12px;float:right;margin:0 0 24px 24px;object-fit:cover;overflow:hidden}@media(max-width:480px){img{float:none;margin:0 0 20px 0}}.intro{overflow:auto}</style>
+<style>
+  .journal-page { max-width: 760px; margin: 0 auto; padding: 72px 24px 96px; color: #f5f7fb;
+     }
+  .journal-kicker { font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: #77e0ff; margin: 0 0 18px; }
+  .journal-page h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.1; margin: 0 0 14px; letter-spacing: -0.01em; }
+  .journal-meta { font-family: 'Manrope', sans-serif; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #aeb7c4; margin: 0 0 40px; }
+  .journal-body { font-size: 17px; line-height: 1.85; }
+  .journal-body p { margin: 0 0 22px; }
+  .journal-body h2 { font-size: 22px; margin: 38px 0 14px; letter-spacing: 0; }
+  .journal-body blockquote { margin: 30px 0; padding-left: 20px; border-left: 2px solid #77e0ff; color: #aeb7c4; font-style: italic; }
+  .journal-body a { color: #77e0ff; }
+  .journal-back { display: inline-block; margin-top: 44px; font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: #77e0ff; text-decoration: none; border-bottom: 1px solid #77e0ff55; padding-bottom: 3px; }
+  .journal-list { list-style: none; padding: 0; margin: 0; }
+  .journal-list li { padding: 22px 0; border-bottom: 1px solid #aeb7c433; }
+  .journal-list a { color: #f5f7fb; text-decoration: none; font-size: 20px; }
+  .journal-list .d { display: block; font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #aeb7c4; margin-top: 6px; }
+</style>
+</head><body><main>
+<main class="journal-page">
+  <p class="journal-kicker">Field Notes</p>
+  
+
+
+
+
+
+
+
+
+<h1>The Threat Model That Fits on One Page</h1>
+<p class="meta">December 15, 2026 · Field Notes</p>
+<div class="journal-body">
+<p>Threat modeling has become a document industry. There are frameworks, matrices, canvas templates, and consultants who will facilitate a two-day workshop that produces a forty-page artifact nobody opens again.</p>
+<p>A useful threat model is one page. It has four lines: what we are protecting, who wants it, what we have already accepted, and what would make us change our mind.</p>
+<p>The first line is harder than it sounds, because “the data” is not an asset. Name the specific thing: the customer payment tokens, the admin console, the signing key, the support inbox. If you cannot name it in five words, you do not yet know what you are protecting.</p>
+<p>The second line needs a who, not a category. “Nation-state actors” is a category. “Someone who can phish a support agent and has the patience to wait three weeks” is a who, and it implies a control you can actually build.</p>
+<p>The third line is where most teams lie. Every system has accepted risk. Writing it down &mdash; we accept that a compromised laptop with a valid session token can read any customer record &mdash; turns an unspoken assumption into a decision with an owner and a date.</p>
+<p>The fourth line is what keeps the page alive. If we onboard a payment processor, if we hire twenty support agents in a new country, if we expose the admin console to the internet, each of those should trigger a rewrite. A threat model that only changes when someone schedules a workshop is a museum piece.</p>
+<p>I have used this on a four-person startup and on a platform with eleven million users. The page looked different; the discipline did not. In both cases the value came from the argument, not the document. The hour where an engineer says “I did not know that token could do that” is the entire return on the exercise.</p>
+<p>What you do not need is a scoring system. CVSS scores are for vulnerabilities, not for your architecture. Multiplying likelihood by impact produces a number that feels rigorous and decides nothing, and it invites the team to argue about the arithmetic instead of the exposure.</p>
+<p>Review the page when the architecture changes, when the team changes, and when something in the news makes you uneasy. That is roughly quarterly for most companies, and it takes less time than the meeting where you would have discussed whether to do a threat model.</p>
+<p>The point is not to be thorough. The point is to be able to say, in one sentence, what would hurt us and what we have done about it. If nobody on the team can say that sentence, the document was never the problem.</p>
+</div><footer><a href="https://calitoy.com/">Calitoy.com</a> · <a href="https://author.calitoy.com/">Author bookshelf</a></footer></main><script>function reveal(){const id=location.hash.slice(1);const el=document.getElementById(id);if(el&&el.tagName==="DETAILS")el.open=true}addEventListener("hashchange",reveal);reveal();</script><script src="https://ads.calitoy.com/widget.js" defer></script>
+</body></html>
