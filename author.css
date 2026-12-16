@@ -143,3 +143,11 @@ h2 { font-size: clamp(2.05rem, 4.2vw, 3.1rem); letter-spacing: -.035em; text-wra
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Newsie editions: Pictureless + Illustrated covers */
+.newsie-editions { display: grid; grid-template-columns: repeat(2, minmax(0, 150px)); gap: 18px; margin-top: 22px; }
+.newsie-edition { display: flex; flex-direction: column; gap: 4px; text-decoration: none; color: inherit; }
+.newsie-edition img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; box-shadow: 5px 7px 16px #4a332b2e; margin-bottom: 8px; }
+.newsie-edition span { font: 600 .95rem/1.2 var(--serif); }
+.newsie-edition small { color: var(--wine); font-size: .74rem; font-weight: 650; }
+.newsie-edition:hover small { text-decoration: underline; }

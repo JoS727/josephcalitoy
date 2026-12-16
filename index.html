@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#f4f0e8">
   <link rel="canonical" href="https://josephcalitoy.com/">
   <link rel="icon" type="image/png" href="/calitoy-favicon.png">
-  <link rel="stylesheet" href="/author.css?v=20261210">
+  <link rel="stylesheet" href="/author.css?v=20261216">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Joseph M. Calitoy — Author">
   <meta property="og:title" content="Joseph M. Calitoy | Author &amp; Books">
@@ -58,6 +58,7 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header wrap">
+    <div data-calitoy-window></div>
     <a class="wordmark" href="/" aria-label="Joseph M. Calitoy, author homepage">Joseph M. Calitoy<span>Author</span></a>
     <nav aria-label="Main navigation">
       <a href="#books">Books</a>
@@ -91,8 +92,18 @@
         <div class="newsie-description">
           <p class="book-opening">A boy, a morning paper route, and a town full of memories.</p>
           <p>A novel about the quiet power of showing up when it matters.</p>
+          <div class="newsie-editions">
+            <a class="newsie-edition" href="https://www.amazon.com/dp/B0HVDSYH9D" aria-label="That Newsie Kid: Paper Past Forward, Pictureless edition, on Amazon">
+              <img src="/assets/newsie-pictureless-cover.jpg" width="200" height="320" alt="Cover of That Newsie Kid: Paper Past Forward, Pictureless edition" loading="lazy">
+              <span>Pictureless</span><small>View on Amazon</small>
+            </a>
+            <a class="newsie-edition" href="https://www.amazon.com/dp/B0HVJF54HW" aria-label="That Newsie Kid: Paper Past Forward, Illustrated edition, on Amazon">
+              <img src="/assets/newsie-illustrated-cover.jpg" width="297" height="445" alt="Cover of That Newsie Kid: Paper Past Forward, Illustrated edition" loading="lazy">
+              <span>Illustrated</span><small>View on Amazon</small>
+            </a>
+          </div>
           <a class="button" href="/thatnewsiekid/">Explore the book <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-          <p class="edition-note">Paperback and hardcover listings.</p>
+          <p class="edition-note">Two editions: Pictureless and Illustrated. Amazon shows current prices and availability.</p>
         </div>
       </article>
       <article class="pause-book" aria-labelledby="pause-heading">
@@ -131,10 +142,8 @@
       <a class="button button-outline" href="mailto:joseph@xcalitoy.com?subject=Literary%20inquiry">Email Joseph <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13L13 3M5 3h8v8"/></svg></a>
     </section>
   </main>
-  <footer class="site-footer wrap">
-    <p>© 2026 Joseph M. Calitoy</p>
-    <a href="https://calitoy.com/">Part of Calitoy <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13L13 3M5 3h8v8"/></svg></a>
-    <a href="#author-name">Back to top <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13V3M4 7l4-4 4 4"/></svg></a>
-  </footer>
+  <div data-calitoy-footer></div>
+<script src="https://calitoy.com/assets/calitoy-window.js" defer></script>
+<script src="https://calitoy.com/assets/calitoy-footer.js" defer></script>
 </body>
 </html>
