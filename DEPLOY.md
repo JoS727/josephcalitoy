@@ -1,17 +1,16 @@
 # Deploying josephcalitoy.com
 
-## The live domain is NOT served by Cloudflare Pages
+## The live domain is served by Cloudflare Pages (since 2026-12-16)
 
-`josephcalitoy.com` resolves to an A record `40.160.137.11` (core8, OVH) and is
-served by **nginx** from `/var/www/josephcalitoy.com/html`, a git checkout of this
-repo. Verified 2026-11-21: the Pages project `josephcalitoy` has no custom domain
-(all 43 projects checked), and the live page carried a 2026-11-07 `last-modified`
-while Pages had already built the newest commit — so pushes to `main` do **not**
-change the live site. Publishing a change means updating that checkout on core8
-(`ssh core8`, then `git pull` or a direct file edit), not merging to `main`.
+On 2026-12-16 `josephcalitoy.com` and `www.josephcalitoy.com` were moved from the
+core8 (OVH) nginx origin to the Pages project `josephcalitoy`: both DNS records are
+now proxied CNAMEs to `josephcalitoy.pages.dev`, and both are custom domains on the
+project. Pushes to `main` now publish the live site, and `_redirects` is honored.
 
-The rest of this file describes the Cloudflare Pages path, which still builds to
-`josephcalitoy.pages.dev` on every push and is useful for previews only.
+Rollback: set the apex record back to `A 40.160.137.11` (proxied) and `www` back to
+`CNAME josephcalitoy.com`. The old nginx checkout at `/var/www/josephcalitoy.com/html`
+on core8 was not touched.
+
 
 The site is a static site on **Cloudflare Pages**, deployed **automatically on
 push to `main`**. Merge or push to `main` and Cloudflare builds and publishes.
