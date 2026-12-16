@@ -151,3 +151,10 @@ h2 { font-size: clamp(2.05rem, 4.2vw, 3.1rem); letter-spacing: -.035em; text-wra
 .newsie-edition span { font: 600 .95rem/1.2 var(--serif); }
 .newsie-edition small { color: var(--wine); font-size: .74rem; font-weight: 650; }
 .newsie-edition:hover small { text-decoration: underline; }
+
+/* Small screens: wordmark on row one (beside the Calitoy window icon), own nav on row two */
+@media (max-width: 480px) {
+  .site-header { flex-wrap: wrap; min-height: 0; padding-block: 10px 6px; row-gap: 2px; }
+  .site-header nav { width: 100%; flex-wrap: nowrap; gap: 22px; }
+  .site-header nav a { min-height: 36px; font-size: .78rem; }
+}
