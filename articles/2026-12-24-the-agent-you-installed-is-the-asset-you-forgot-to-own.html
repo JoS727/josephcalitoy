@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head>
+<base href="/"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Agent You Installed Is the Asset You Forgot to Own | Josephcalitoy</title><meta name="description" content="Every security product you deploy is, physically, a privileged server with internet reach and credentials nobody on your team wrote."><link rel="canonical" href="https://josephcalitoy.com/articles/2026-12-24-the-agent-you-installed-is-the-asset-you-forgot-to-own.html"><link rel="icon" href="/calitoy-favicon.png"><style>body{margin:0;background:#080912;color:#e9e6df;font:17px/1.65 system-ui,sans-serif}main{max-width:980px;margin:auto;padding:48px 24px}h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.1;margin:.3em 0}h2{line-height:1.2}a{color:#d6a63b}a:focus-visible,summary:focus-visible{outline:3px solid #d6a63b;outline-offset:4px}.eyebrow{color:#d6a63b;text-transform:uppercase;letter-spacing:.2em;font-size:.8rem}.intro{max-width:740px}.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px;margin-top:24px}details{border:1px solid #55515c;border-radius:12px;padding:20px;background:#12131d;align-self:start}summary{cursor:pointer;font-weight:700;font-size:1.2rem}summary::marker{color:#d6a63b}.enter{display:inline-block;padding:8px 18px;border:1px solid #d6a63b;border-radius:6px;text-decoration:none}footer{margin-top:36px}img{width:100%;max-width:200px;border-radius:12px;float:right;margin:0 0 24px 24px;object-fit:cover;overflow:hidden}@media(max-width:480px){img{float:none;margin:0 0 20px 0}}.intro{overflow:auto}</style>
+<style>
+  .journal-page { max-width: 760px; margin: 0 auto; padding: 72px 24px 96px; color: #f5f7fb;
+     }
+  .journal-kicker { font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: #77e0ff; margin: 0 0 18px; }
+  .journal-page h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.1; margin: 0 0 14px; letter-spacing: -0.01em; }
+  .journal-meta { font-family: 'Manrope', sans-serif; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #aeb7c4; margin: 0 0 40px; }
+  .journal-body { font-size: 17px; line-height: 1.85; }
+  .journal-body p { margin: 0 0 22px; }
+  .journal-body h2 { font-size: 22px; margin: 38px 0 14px; letter-spacing: 0; }
+  .journal-body blockquote { margin: 30px 0; padding-left: 20px; border-left: 2px solid #77e0ff; color: #aeb7c4; font-style: italic; }
+  .journal-body a { color: #77e0ff; }
+  .journal-back { display: inline-block; margin-top: 44px; font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: #77e0ff; text-decoration: none; border-bottom: 1px solid #77e0ff55; padding-bottom: 3px; }
+  .journal-list { list-style: none; padding: 0; margin: 0; }
+  .journal-list li { padding: 22px 0; border-bottom: 1px solid #aeb7c433; }
+  .journal-list a { color: #f5f7fb; text-decoration: none; font-size: 20px; }
+  .journal-list .d { display: block; font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #aeb7c4; margin-top: 6px; }
+</style>
+</head><body><main>
+<main class="journal-page">
+  <p class="journal-kicker">Field Notes</p>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h1>The Agent You Installed Is the Asset You Forgot to Own</h1>
+<p class="meta">December 24, 2026 · Field Notes</p>
+<p>Every security product you deploy is, physically, a privileged server with internet reach and credentials nobody on your team wrote.</p>
+<p>The endpoint agent runs as root on every host and can execute code on all of them. The vulnerability scanner holds a service account with read access to the whole directory. The backup appliance keeps a copy of everything you have ever owned, and gets patched quarterly by a vendor whose release notes you do not read.</p>
+<p>Ask most organisations who owns the appliance and you get a pause. It was bought by someone who has since left. Procurement has the purchase order. Facilities has the rack slot. IT has a login. Nobody has a patch calendar.</p>
+<p>The worst version of this I have seen was a backup product with an internet-facing management console, a default port, a local administrator account and no second factor. It held the last line of defence for the estate. It was also the softest target in it. Nobody had thought of it as a server, because it was a security purchase.</p>
+<p>That is the reasoning error. We grant trust by category. A tool that exists to protect us is filed as protected, and then exempted from the controls we apply to everything else. Trust is not a product category. Exposure is a fact about a network, not about a vendor's marketing.</p>
+<p>What I do now is unglamorous. Every security tool enters the same register as any other server: owner by name, data classification, network exposure, patch owner, credential store, decommission date. One spreadsheet. It takes an afternoon and it changes the conversation in every audit that follows.</p>
+<p>I also keep one rule that has saved me twice. No security product gets deployed without the name of the human who will patch it. If nobody will take that name, we do not buy the product. The vendor will be offended. The vendor is not the one who will be woken up.</p>
+<p>The adversary does not care what a box is called. They care that it is yours, that it is reachable, and that nobody is watching it. Most of the time the box with the best access and the least attention is the one we bought to keep us safe.</p><footer><a href="https://calitoy.com/">Calitoy.com</a> · <a href="https://author.calitoy.com/">Author bookshelf</a></footer></main><script>function reveal(){const id=location.hash.slice(1);const el=document.getElementById(id);if(el&&el.tagName==="DETAILS")el.open=true}addEventListener("hashchange",reveal);reveal();</script><script src="https://ads.calitoy.com/widget.js" defer></script>
+</body></html>
