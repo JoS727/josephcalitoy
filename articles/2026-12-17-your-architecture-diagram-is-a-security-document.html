@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head>
+<base href="/"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Your Architecture Diagram Is a Security Document | Josephcalitoy</title><meta name="description" content="Boxes and arrows already describe what can reach what. Most diagrams just leave out identity, trust boundaries, and the paths an attacker would actually take."><link rel="canonical" href="https://josephcalitoy.com/articles/2026-12-17-your-architecture-diagram-is-a-security-document.html"><link rel="icon" href="/calitoy-favicon.png"><style>body{margin:0;background:#080912;color:#e9e6df;font:17px/1.65 system-ui,sans-serif}main{max-width:980px;margin:auto;padding:48px 24px}h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.1;margin:.3em 0}h2{line-height:1.2}a{color:#d6a63b}a:focus-visible,summary:focus-visible{outline:3px solid #d6a63b;outline-offset:4px}.eyebrow{color:#d6a63b;text-transform:uppercase;letter-spacing:.2em;font-size:.8rem}.intro{max-width:740px}.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px;margin-top:24px}details{border:1px solid #55515c;border-radius:12px;padding:20px;background:#12131d;align-self:start}summary{cursor:pointer;font-weight:700;font-size:1.2rem}summary::marker{color:#d6a63b}.enter{display:inline-block;padding:8px 18px;border:1px solid #d6a63b;border-radius:6px;text-decoration:none}footer{margin-top:36px}img{width:100%;max-width:200px;border-radius:12px;float:right;margin:0 0 24px 24px;object-fit:cover;overflow:hidden}@media(max-width:480px){img{float:none;margin:0 0 20px 0}}.intro{overflow:auto}</style>
+<style>
+  .journal-page { max-width: 760px; margin: 0 auto; padding: 72px 24px 96px; color: #f5f7fb;
+     }
+  .journal-kicker { font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: #77e0ff; margin: 0 0 18px; }
+  .journal-page h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.1; margin: 0 0 14px; letter-spacing: -0.01em; }
+  .journal-meta { font-family: 'Manrope', sans-serif; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #aeb7c4; margin: 0 0 40px; }
+  .journal-body { font-size: 17px; line-height: 1.85; }
+  .journal-body p { margin: 0 0 22px; }
+  .journal-body h2 { font-size: 22px; margin: 38px 0 14px; letter-spacing: 0; }
+  .journal-body blockquote { margin: 30px 0; padding-left: 20px; border-left: 2px solid #77e0ff; color: #aeb7c4; font-style: italic; }
+  .journal-body a { color: #77e0ff; }
+  .journal-back { display: inline-block; margin-top: 44px; font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: #77e0ff; text-decoration: none; border-bottom: 1px solid #77e0ff55; padding-bottom: 3px; }
+  .journal-list { list-style: none; padding: 0; margin: 0; }
+  .journal-list li { padding: 22px 0; border-bottom: 1px solid #aeb7c433; }
+  .journal-list a { color: #f5f7fb; text-decoration: none; font-size: 20px; }
+  .journal-list .d { display: block; font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #aeb7c4; margin-top: 6px; }
+</style>
+</head><body><main>
+<main class="journal-page">
+  <p class="journal-kicker">Field Notes</p>
+  
+
+
+
+
+
+
+
+
+
+
+<h1>Your Architecture Diagram Is a Security Document</h1>
+<p class="meta">December 17, 2026 · Field Notes</p>
+<div class="journal-body">
+<p>Every architecture diagram is a security document that has not been read that way.</p>
+<p>Boxes and arrows describe what can reach what. That is the skeleton of a threat model, drawn by the team that knows the system best, usually in the first week of a project and almost never updated.</p>
+<p>The problem is what the diagram leaves out. Identity: who is the caller, what credential do they present, what stops one service from claiming to be another. Network path: is that arrow a direct connection, a proxy, a VPN, a public endpoint. Data at rest: which box owns the database, and who else can read it.</p>
+<p>Ask of every arrow, in order: who calls this, with what credential, and what would it take for someone else to be that caller. If the answer is a long-lived token in an environment variable, you have just found the most valuable thing in the diagram.</p>
+<p>Then draw the trust boundaries. The line between your network and a vendor's API is a boundary whether or not it is drawn. So is the line between the admin console and the customer application, even when they share a deployment. Boundaries are where authentication gets decided, so they are the first thing a reviewer should look for and the last thing most diagrams show.</p>
+<p>There is a fourth dimension the boxes miss: time and state. Queues hold work after the request is gone. Retries multiply an action nobody watched. Caches serve data that was true an hour ago. Service accounts outlive the employee who created them. None of this appears as an arrow, and all of it appears in incidents.</p>
+<p>The practical test is to take the diagram into an incident and trace a request on it from edge to database, naming every hop and every credential. If the team cannot do that at 2 p.m. with coffee, nobody is doing it at 2 a.m. with a pager.</p>
+<p>A diagram that cannot be regenerated describes an architecture that no longer exists. Generate it from configuration, date it, and treat a stale one as a finding rather than a reference. The map is only useful if it is the map of the territory you are actually defending.</p>
+</div><footer><a href="https://calitoy.com/">Calitoy.com</a> · <a href="https://author.calitoy.com/">Author bookshelf</a></footer></main><script>function reveal(){const id=location.hash.slice(1);const el=document.getElementById(id);if(el&&el.tagName==="DETAILS")el.open=true}addEventListener("hashchange",reveal);reveal();</script><script src="https://ads.calitoy.com/widget.js" defer></script>
+</body></html>

@@ -1,0 +1,3 @@
+/consulting https://calitoy.work/ 301
+/consulting/* https://calitoy.work/ 301
+/research/* https://calitoy.work/research/:splat 301
