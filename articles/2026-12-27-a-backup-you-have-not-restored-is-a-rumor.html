@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head>
+<base href="/"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A Backup You Have Not Restored Is a Rumor | Josephcalitoy</title><meta name="description" content="Every company I have audited says it has backups. Almost none can tell me the date of the last successful restore."><link rel="canonical" href="https://josephcalitoy.com/articles/2026-12-27-a-backup-you-have-not-restored-is-a-rumor.html"><link rel="icon" href="/calitoy-favicon.png"><style>body{margin:0;background:#080912;color:#e9e6df;font:17px/1.65 system-ui,sans-serif}main{max-width:980px;margin:auto;padding:48px 24px}h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.1;margin:.3em 0}h2{line-height:1.2}a{color:#d6a63b}a:focus-visible,summary:focus-visible{outline:3px solid #d6a63b;outline-offset:4px}.eyebrow{color:#d6a63b;text-transform:uppercase;letter-spacing:.2em;font-size:.8rem}.intro{max-width:740px}.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px;margin-top:24px}details{border:1px solid #55515c;border-radius:12px;padding:20px;background:#12131d;align-self:start}summary{cursor:pointer;font-weight:700;font-size:1.2rem}summary::marker{color:#d6a63b}.enter{display:inline-block;padding:8px 18px;border:1px solid #d6a63b;border-radius:6px;text-decoration:none}footer{margin-top:36px}img{width:100%;max-width:200px;border-radius:12px;float:right;margin:0 0 24px 24px;object-fit:cover;overflow:hidden}@media(max-width:480px){img{float:none;margin:0 0 20px 0}}.intro{overflow:auto}</style>
+<style>
+  .journal-page { max-width: 760px; margin: 0 auto; padding: 72px 24px 96px; color: #f5f7fb;
+     }
+  .journal-kicker { font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: #77e0ff; margin: 0 0 18px; }
+  .journal-page h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.1; margin: 0 0 14px; letter-spacing: -0.01em; }
+  .journal-meta { font-family: 'Manrope', sans-serif; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #aeb7c4; margin: 0 0 40px; }
+  .journal-body { font-size: 17px; line-height: 1.85; }
+  .journal-body p { margin: 0 0 22px; }
+  .journal-body h2 { font-size: 22px; margin: 38px 0 14px; letter-spacing: 0; }
+  .journal-body blockquote { margin: 30px 0; padding-left: 20px; border-left: 2px solid #77e0ff; color: #aeb7c4; font-style: italic; }
+  .journal-body a { color: #77e0ff; }
+  .journal-back { display: inline-block; margin-top: 44px; font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: #77e0ff; text-decoration: none; border-bottom: 1px solid #77e0ff55; padding-bottom: 3px; }
+  .journal-list { list-style: none; padding: 0; margin: 0; }
+  .journal-list li { padding: 22px 0; border-bottom: 1px solid #aeb7c433; }
+  .journal-list a { color: #f5f7fb; text-decoration: none; font-size: 20px; }
+  .journal-list .d { display: block; font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #aeb7c4; margin-top: 6px; }
+</style>
+</head><body><main>
+<main class="journal-page">
+  <p class="journal-kicker">Field Notes</p>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h1>A Backup You Have Not Restored Is a Rumor</h1>
+<p class="meta">December 27, 2026 · Field Notes</p>
+<p>Every company I have audited says it has backups. Almost none can tell me the date of the last successful restore. Those two facts are not the same kind of fact, and the gap between them is where companies die.</p>
+<p>A backup is a file. A restore is a procedure. The file proves you spent money. The procedure proves you can come back.</p>
+<p>I ask three questions now, in this order. When did you last restore from the oldest backup you keep? Who owns that restore, by name? How long did it take, measured, not estimated? Most teams can answer the first with a date from a dashboard that checks whether the job ran. Very few can answer the second, and the third usually produces a number that has never been tested at full size.</p>
+<p>The oldest backup question matters because it is the one that finds the rot. Restoring yesterday's snapshot is easy. Restoring the one from four months ago, which is what you actually need when an encryption bug has been quietly corrupting records since spring, exercises a different path: older formats, a schema that has since changed, credentials that have rotated. That is the restore that fails.</p>
+<p>Ransomware changed the arithmetic. An attacker who reaches your backup console does not need to encrypt your production data; they encrypt the copies and wait. Immutable storage, an offline copy, a separate account with credentials the domain admin does not hold &mdash; these are not paranoia. They are the difference between an incident and an extinction event.</p>
+<p>Backup is not disaster recovery. Backup answers &ldquo;what did we lose.&rdquo; Disaster recovery answers &ldquo;what do we do for the next fourteen hours while we find out.&rdquo; The second question belongs to the business, not to the infrastructure team, and it needs an owner who can make a call at two in the morning about which systems come back first.</p>
+<p>So put the restore drill on the calendar the way you put a fire drill on the calendar, and invite the people who will be in the room. Do it on a Tuesday, in daylight, with the business watching. It will be slow and slightly embarrassing. That is the cheapest possible version of the day you are actually preparing for.</p>
+<p>And the uncomfortable one: some of what you are faithfully backing up should be deleted. Old customer records you have no lawful basis to keep, test data from 2019, a mailbox belonging to someone who left. A restore brings all of it back. Backups are a retention decision wearing an infrastructure costume, and nobody wants to make it.</p>
+<p>I would rather see one tested restore with a named owner and a measured time than a hundred green checkmarks on a dashboard. The checkmarks prove the job ran. Only the restore proves you have a company on the other side.</p><footer><a href="https://calitoy.com/">Calitoy.com</a> · <a href="https://author.calitoy.com/">Author bookshelf</a></footer></main><script>function reveal(){const id=location.hash.slice(1);const el=document.getElementById(id);if(el&&el.tagName==="DETAILS")el.open=true}addEventListener("hashchange",reveal);reveal();</script><script src="https://ads.calitoy.com/widget.js" defer></script>
+</body></html>
