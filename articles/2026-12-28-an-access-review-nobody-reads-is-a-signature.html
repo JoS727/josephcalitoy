@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head>
+<base href="/"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>An Access Review Nobody Reads Is a Signature | Josephcalitoy</title><meta name="description" content="Every quarter the spreadsheet goes out. Managers click approve. The auditor collects the evidence and files it."><link rel="canonical" href="https://josephcalitoy.com/articles/2026-12-28-an-access-review-nobody-reads-is-a-signature.html"><link rel="icon" href="/calitoy-favicon.png"><style>body{margin:0;background:#080912;color:#e9e6df;font:17px/1.65 system-ui,sans-serif}main{max-width:980px;margin:auto;padding:48px 24px}h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.1;margin:.3em 0}h2{line-height:1.2}a{color:#d6a63b}a:focus-visible,summary:focus-visible{outline:3px solid #d6a63b;outline-offset:4px}.eyebrow{color:#d6a63b;text-transform:uppercase;letter-spacing:.2em;font-size:.8rem}.intro{max-width:740px}.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px;margin-top:24px}details{border:1px solid #55515c;border-radius:12px;padding:20px;background:#12131d;align-self:start}summary{cursor:pointer;font-weight:700;font-size:1.2rem}summary::marker{color:#d6a63b}.enter{display:inline-block;padding:8px 18px;border:1px solid #d6a63b;border-radius:6px;text-decoration:none}footer{margin-top:36px}img{width:100%;max-width:200px;border-radius:12px;float:right;margin:0 0 24px 24px;object-fit:cover;overflow:hidden}@media(max-width:480px){img{float:none;margin:0 0 20px 0}}.intro{overflow:auto}</style>
+<style>
+  .journal-page { max-width: 760px; margin: 0 auto; padding: 72px 24px 96px; color: #f5f7fb;
+     }
+  .journal-kicker { font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: #77e0ff; margin: 0 0 18px; }
+  .journal-page h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.1; margin: 0 0 14px; letter-spacing: -0.01em; }
+  .journal-meta { font-family: 'Manrope', sans-serif; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #aeb7c4; margin: 0 0 40px; }
+  .journal-body { font-size: 17px; line-height: 1.85; }
+  .journal-body p { margin: 0 0 22px; }
+  .journal-body h2 { font-size: 22px; margin: 38px 0 14px; letter-spacing: 0; }
+  .journal-body blockquote { margin: 30px 0; padding-left: 20px; border-left: 2px solid #77e0ff; color: #aeb7c4; font-style: italic; }
+  .journal-body a { color: #77e0ff; }
+  .journal-back { display: inline-block; margin-top: 44px; font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: #77e0ff; text-decoration: none; border-bottom: 1px solid #77e0ff55; padding-bottom: 3px; }
+  .journal-list { list-style: none; padding: 0; margin: 0; }
+  .journal-list li { padding: 22px 0; border-bottom: 1px solid #aeb7c433; }
+  .journal-list a { color: #f5f7fb; text-decoration: none; font-size: 20px; }
+  .journal-list .d { display: block; font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #aeb7c4; margin-top: 6px; }
+</style>
+</head><body><main>
+<main class="journal-page">
+  <p class="journal-kicker">Field Notes</p>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h1>An Access Review Nobody Reads Is a Signature</h1>
+<p class="meta">December 28, 2026 · Field Notes</p>
+<p>Every quarter the spreadsheet goes out. Managers click approve. The auditor collects the evidence and files it. Nobody has looked at a single permission.</p><p>I watched a vice president approve four hundred and twelve entitlements in under a minute. When I asked about one of the accounts, he said he assumed IT had checked it. IT assumed the manager had checked it. That circle is the control.</p><p>An access review is not a compliance artifact. It is the only recurring moment when the business is formally asked whether someone&rsquo;s access still matches their job. If that moment is a rubber stamp, you have automated the appearance of oversight and removed the substance.</p><p>Make the review real by narrowing it. Do not review the whole population every quarter; review privilege. Domain admins, cloud owners, finance approvers, service accounts, anyone who can move money or delete data. The population review can be sampled and risk-scored. The privileged review should be read line by line by someone who knows the work.</p><p>Attach evidence to every line. &ldquo;Jane Doe, Admin&rdquo; is a name. &ldquo;Jane Doe, domain admin, three logins in ninety days, none since the migration, no change ticket in six months&rdquo; is a decision. The reviewer needs the last activity, the scope, and the reason the access exists. Without those, the only honest answer is &ldquo;I don&rsquo;t know,&rdquo; and &ldquo;I don&rsquo;t know&rdquo; should not resolve to approve.</p><p>Remove the default. Blank the column, and require a sentence for every continuation above a threshold. Friction is not a bug in this process; it is the entire point. A review that takes four minutes is a review of nothing.</p><p>Then fix the half everyone forgets: non-human identities. Service accounts, API keys, OAuth grants, CI tokens. They do not complain, they do not leave, and they accumulate quietly with permissions nobody remembers granting. If your review covers only people, it covers the easy half of your risk.</p><p>At the end, measure the result, not the completion rate. How many entitlements were removed. How many owners were identified. How many stale accounts were found. A review that removes nothing has either found a perfect company or, far more likely, asked nobody to think. If it can be completed without opening another system, it is not a review. It is a signature, and signatures are what auditors collect while attackers collect permissions.</p><footer><a href="https://calitoy.com/">Calitoy.com</a> · <a href="https://author.calitoy.com/">Author bookshelf</a></footer></main><script>function reveal(){const id=location.hash.slice(1);const el=document.getElementById(id);if(el&&el.tagName==="DETAILS")el.open=true}addEventListener("hashchange",reveal);reveal();</script><script src="https://ads.calitoy.com/widget.js" defer></script>
+</body></html>
